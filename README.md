@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: solvionsolutions/guardlayer-scan@v1
+      - uses: solvionholdings/guardlayer-scan@v1
         with:
           fail-on: critical   # critical | warning | never
 ```
